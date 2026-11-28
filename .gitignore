@@ -10,7 +10,7 @@ target/
 .factorypath
 .project
 .settings
-.springBeans
+.springBeansager 
 .sts4-cache
 
 ### IntelliJ IDEA ###
@@ -31,3 +31,4 @@ build/
 
 ### VS Code ###
 .vscode/
+node_modules
